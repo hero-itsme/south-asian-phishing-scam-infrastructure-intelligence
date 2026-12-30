@@ -25,4 +25,4 @@ Threat landscape, country and sector targeting, brand impersonation, delivery me
 This is a desk assessment of public and supplied material. No malware was analysed, nothing was probed and no indicator was tested against telemetry. The picture for Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Afghanistan and the Maldives remains largely undocumented.
 
 ## Using the indicators
-Indicators are defanged and several are historical. Validate them before blocking. Do not visit the listed domains.
+Indicators are defanged and several are historical. Validate them before blocking.
