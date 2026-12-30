@@ -36,9 +36,3 @@ Links are those embedded in the report. They were not re-checked while preparing
 - [CyberPeace: I4C mule WhatsApp advisory](<https://cyberpeace.org/resources/blogs/a-new-threat-to-digital-safety-i4c-warns-against-whatsapp-web-account-renting>)
 - [ETV Bharat: I4C Android God Mode advisory](<https://www.etvbharat.com/en/technology/beware-of-cellphone-malware-android-god-mode-says-i4c-enn26033104591>)
 
-## Not read or not retrieved
-- I4C Mule WhatsApp and Android God Mode original PDFs (press and secondary coverage used)
-- CERT-In CIAD-2008-0058 (could not be retrieved; not relied on)
-- NUTECH SideWinder advisory (no readable text)
-- BGD CIRT SideWinder advisory (page not found; title only)
-- CERT-In CIAD-2026-0058, CRAFTY FALCON (not reviewed)
