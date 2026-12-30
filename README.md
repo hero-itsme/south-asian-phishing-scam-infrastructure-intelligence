@@ -1,44 +1,28 @@
-# South Asian Phishing & Scam Infrastructure Intelligence
+# The South Asian Phishing Ecosystem
 
-**CTI research | South Asia | Public-source analysis**
+Regional targeting, PhaaS operations and scam infrastructure. A cyber threat intelligence assessment of India and South Asia, 2026.
 
-This project examines how phishing and online scam operations target people and organisations across South Asia. It focuses on phishing-as-a-service (PhaaS), credential theft, impersonation campaigns and the infrastructure used to deliver them.
+**Classification:** TLP:CLEAR | **Date:** 30 December 2026 | **Overall confidence:** Moderate
 
-> **Research status:** Initial research in progress. This repository does not yet contain independently validated campaign findings or live indicators.
+## Files
+| File | Contents |
+|---|---|
+| `South_Asia_Phishing_CTI.pdf` | Full report |
+| `advisory.md` | Short advisory with actions and indicators |
+| `sources.md` | References and source limits |
 
-## What this research covers
+## Key findings
+- Sideloaded Android APKs are a major route from lure to financial loss in India.
+- Lures borrow trusted names: banks, regulators, toll services, pilgrim bookings, Apple Support and crypto wallets.
+- Attackers increasingly seek OTPs, OAuth tokens, wallet approvals and messaging sessions, not only passwords.
+- Paid ads and search ranking are a delivery route of their own.
+- PhaaS is active against the region, but few kits or sellers are publicly named.
 
-- Phishing and smishing themes targeting South Asian users
-- Impersonation of banks, payment services, government bodies and well-known brands
-- PhaaS platforms and credential-harvesting techniques
-- Publicly documented phishing domains and delivery infrastructure
-- Regional targeting patterns and defensive recommendations
+## What the report covers
+Threat landscape, country and sector targeting, brand impersonation, delivery methods and attack chains, PhaaS kits, Telegram's role, infrastructure, regional comparison, MITRE ATT&CK mapping, IOCs, detections, recommendations and intelligence gaps.
 
-## Geographic scope
+## Limitations
+This is a desk assessment of public and supplied material. No malware was analysed, nothing was probed and no indicator was tested against telemetry. The picture for Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Afghanistan and the Maldives remains largely undocumented.
 
-Initial focus: India, Bangladesh, Pakistan, Nepal and Sri Lanka. Other South Asian countries will be included when credible public reporting is available.
-
-## Key questions
-
-1. Which organisations, sectors and services are being impersonated?
-2. What lures and delivery methods are used?
-3. What is publicly known about the phishing kits or services behind campaigns?
-4. Are there infrastructure or behavioural patterns worth monitoring?
-5. What can defenders do to reduce exposure?
-
-## How findings will be presented
-
-Each finding will include its source, observation date where available, evidence status and confidence. Third-party reporting will be clearly distinguished from independent technical observations. No actor attribution or regional trend claim will be made without adequate evidence.
-
-## Repository contents
-
-- [`advisory.md`](advisory.md) — the research brief and advisory structure
-- [`sources.md`](sources.md) — public sources used for research
-
-## Safety
-
-This is defensive, open-source research. No criminal services will be purchased or accessed, and no stolen credentials, personal victim data or private communications will be published. Treat any future indicators as leads that require validation before blocking.
-
-**Author:** [Your name / GitHub profile]  
-**Handling:** TLP:CLEAR  
-**Disclaimer:** Independent research; not affiliated with any government, CERT or security vendor.
+## Using the indicators
+Indicators are defanged and several are historical. Validate them before blocking. Do not visit the listed domains.
